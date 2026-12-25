@@ -1271,13 +1271,13 @@
         "message": "INA226 I2C Bus"
     },
     "configurationIna226I2cBusHelp": {
-        "message": "Hardware I2C bus connected to the INA226."
+        "message": "Hardware I2C bus connected to the INA226. 0 is the bus defined by the board. Only on boards with more than one I2C bus."
     },
     "configurationIna226I2cAddress": {
         "message": "INA226 I2C Address"
     },
     "configurationIna226I2cAddressHelp": {
-        "message": "7-bit I2C address in decimal. 64 is 0x40 and 79 is 0x4F."
+        "message": "7-bit I2C address in decimal. 0 is the default address 64 (0x40). The INA226 accepts 64 (0x40) to 79 (0x4F)."
     },
     "configurationIna226ShuntResistance": {
         "message": "INA226 Shunt Resistance (µΩ)"
